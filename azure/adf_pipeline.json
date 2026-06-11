@@ -1,0 +1,77 @@
+{
+  "name": "FleetOperationsPipeline",
+  "description": "End-to-end Azure Data Factory pipeline for Fleet Operations Analytics. Ingests raw CSV data from ADLS Gen2, transforms using Data Flows, and loads to Synapse Analytics.",
+  "properties": {
+    "activities": [
+      {
+        "name": "CopyRawDataToADLS",
+        "type": "Copy",
+        "description": "Ingest raw fleet CSVs from source to ADLS Gen2 Bronze layer",
+        "inputs": [{ "referenceName": "SourceFleetCSV", "type": "DatasetReference" }],
+        "outputs": [{ "referenceName": "ADLS_Bronze_Fleet", "type": "DatasetReference" }],
+        "typeProperties": {
+          "source": { "type": "DelimitedTextSource" },
+          "sink": { "type": "AzureBlobFSSink" },
+          "enableStaging": false
+        }
+      },
+      {
+        "name": "TransformToSilver",
+        "type": "ExecuteDataFlow",
+        "description": "Apply data quality rules, clean nulls, enrich with derived columns",
+        "dependsOn": [{ "activity": "CopyRawDataToADLS", "dependencyConditions": ["Succeeded"] }],
+        "typeProperties": {
+          "dataflow": { "referenceName": "FleetDataCleaningFlow", "type": "DataFlowReference" },
+          "compute": { "coreCount": 8, "computeType": "General" }
+        }
+      },
+      {
+        "name": "TransformToGold",
+        "type": "ExecuteDataFlow",
+        "description": "Build analytics-ready aggregations: KPIs, vehicle summaries, route analysis",
+        "dependsOn": [{ "activity": "TransformToSilver", "dependencyConditions": ["Succeeded"] }],
+        "typeProperties": {
+          "dataflow": { "referenceName": "FleetAnalyticsAggregationFlow", "type": "DataFlowReference" },
+          "compute": { "coreCount": 8, "computeType": "General" }
+        }
+      },
+      {
+        "name": "LoadToSynapse",
+        "type": "Copy",
+        "description": "Load Gold layer data to Azure Synapse Analytics dedicated SQL pool",
+        "dependsOn": [{ "activity": "TransformToGold", "dependencyConditions": ["Succeeded"] }],
+        "inputs": [{ "referenceName": "ADLS_Gold_Fleet", "type": "DatasetReference" }],
+        "outputs": [{ "referenceName": "Synapse_Fleet_DW", "type": "DatasetReference" }],
+        "typeProperties": {
+          "source": { "type": "ParquetSource" },
+          "sink": { "type": "SqlDWSink", "allowPolyBase": true }
+        }
+      },
+      {
+        "name": "NotifyOnFailure",
+        "type": "WebActivity",
+        "description": "Send Teams notification on pipeline failure",
+        "dependsOn": [{ "activity": "LoadToSynapse", "dependencyConditions": ["Failed"] }],
+        "typeProperties": {
+          "url": "@pipeline().parameters.TeamsWebhookUrl",
+          "method": "POST",
+          "body": {
+            "text": "Fleet Pipeline FAILED at @{utcNow()}. Pipeline: @{pipeline().Pipeline}"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "TeamsWebhookUrl": { "type": "string" },
+      "SourcePath": { "type": "string", "defaultValue": "raw/fleet/" },
+      "SinkPath": { "type": "string", "defaultValue": "gold/fleet/" }
+    },
+    "annotations": ["Fleet", "Analytics", "ETL", "Medallion Architecture"],
+    "lastPublishTime": "2024-01-15T10:00:00Z"
+  },
+  "medallion_architecture": {
+    "bronze": "Raw CSV ingestion from source systems → ADLS Gen2 raw container",
+    "silver": "Cleaned, deduplicated, type-cast data → ADLS Gen2 processed container",
+    "gold":   "KPI aggregations, analytical views → Synapse Analytics / Snowflake"
+  }
+}

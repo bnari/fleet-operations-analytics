@@ -1,0 +1,301 @@
+driver_id,first_name,last_name,license_class,license_state,hire_date,status,years_experience,safety_score,base_state
+DRV-0001,Linda,Lee,CDL-B,NC,2024-02-08,Active,17,74.0,GA
+DRV-0002,Maria,Martin,CDL-C,GA,2017-01-19,Active,17,93.4,TX
+DRV-0003,Michael,Brown,CDL-B,NC,2023-06-29,On Leave,20,96.5,MI
+DRV-0004,Barbara,Wilson,CDL-B,IL,2021-04-26,Active,10,83.6,TX
+DRV-0005,Susan,Taylor,CDL-C,MI,2018-07-21,Active,21,76.5,CA
+DRV-0006,Jessica,Jones,CDL-C,TX,2024-01-02,Active,17,86.3,IL
+DRV-0007,Karen,Martin,CDL-C,MI,2018-04-19,Active,10,96.3,NY
+DRV-0008,James,Jackson,CDL-A,PA,2017-02-23,On Leave,22,71.7,FL
+DRV-0009,David,Jones,CDL-A,FL,2018-10-23,Active,7,92.6,PA
+DRV-0010,Barbara,Jackson,CDL-A,MI,2021-01-10,Active,23,78.6,PA
+DRV-0011,Richard,Johnson,CDL-A,FL,2021-04-13,Active,7,88.6,GA
+DRV-0012,Jessica,Miller,CDL-C,CA,2019-07-14,Terminated,10,83.5,OH
+DRV-0013,Linda,Jackson,CDL-A,NY,2019-02-06,Terminated,9,86.7,TX
+DRV-0014,David,Smith,CDL-B,GA,2018-10-23,Active,23,98.1,PA
+DRV-0015,Maria,Anderson,CDL-B,NC,2018-09-23,Active,18,80.7,IL
+DRV-0016,Robert,Garcia,CDL-B,MI,2022-11-24,Terminated,18,82.1,IL
+DRV-0017,Richard,Taylor,CDL-B,FL,2019-06-27,Active,7,98.5,NC
+DRV-0018,James,Brown,CDL-C,IL,2022-12-14,Active,15,77.2,NC
+DRV-0019,Richard,Jackson,CDL-A,NY,2023-12-21,On Leave,9,86.2,FL
+DRV-0020,Jessica,Lee,CDL-B,PA,2017-04-13,Active,10,96.9,CA
+DRV-0021,Linda,Garcia,CDL-C,MI,2020-08-06,Active,1,88.8,CA
+DRV-0022,William,Martin,CDL-A,CA,2024-07-09,Active,18,94.9,NY
+DRV-0023,Michael,Smith,CDL-B,IL,2024-04-03,Terminated,2,72.6,PA
+DRV-0024,Robert,Davis,CDL-B,NY,2019-01-01,Terminated,13,83.5,NY
+DRV-0025,Joseph,Brown,CDL-C,PA,2021-11-10,Terminated,21,91.6,OH
+DRV-0026,Robert,Moore,CDL-C,OH,2023-07-28,Active,10,93.6,FL
+DRV-0027,Thomas,Jackson,CDL-B,PA,2023-10-22,On Leave,16,74.7,CA
+DRV-0028,Susan,Jones,CDL-B,IL,2018-07-14,On Leave,1,86.6,MI
+DRV-0029,James,Jackson,CDL-C,MI,2018-08-04,Active,3,79.1,IL
+DRV-0030,Michael,Garcia,CDL-A,CA,2019-05-19,On Leave,20,95.0,CA
+DRV-0031,Maria,Lee,CDL-C,MI,2018-04-16,Active,3,78.7,OH
+DRV-0032,Karen,Taylor,CDL-B,TX,2019-10-25,Active,22,89.7,OH
+DRV-0033,William,Taylor,CDL-B,GA,2020-03-14,Active,11,88.5,FL
+DRV-0034,Jessica,Taylor,CDL-B,TX,2023-07-22,Active,1,79.4,CA
+DRV-0035,Jessica,Jones,CDL-C,IL,2024-03-10,Active,16,83.9,IL
+DRV-0036,Linda,Garcia,CDL-C,NC,2020-06-06,Active,3,95.3,TX
+DRV-0037,Robert,Williams,CDL-A,MI,2023-01-17,Active,21,70.9,NC
+DRV-0038,William,Johnson,CDL-C,FL,2023-07-01,Active,18,96.8,MI
+DRV-0039,Michael,Moore,CDL-B,CA,2022-04-19,Active,25,87.7,FL
+DRV-0040,Robert,Jackson,CDL-B,MI,2018-07-04,Active,1,89.9,NC
+DRV-0041,Michael,Lee,CDL-A,TX,2024-09-04,Active,19,98.5,TX
+DRV-0042,Barbara,White,CDL-A,OH,2022-06-05,Active,9,81.1,PA
+DRV-0043,Jessica,Jackson,CDL-B,GA,2024-07-02,Active,2,71.2,IL
+DRV-0044,David,Wilson,CDL-C,MI,2018-02-28,Active,19,75.2,NY
+DRV-0045,Robert,Wilson,CDL-B,CA,2021-02-06,On Leave,17,82.2,IL
+DRV-0046,James,Jones,CDL-B,TX,2022-06-19,Active,8,72.3,FL
+DRV-0047,Patricia,Moore,CDL-C,OH,2019-05-18,Active,22,76.9,IL
+DRV-0048,Karen,White,CDL-A,NC,2018-04-11,Active,6,89.4,NY
+DRV-0049,Michael,Garcia,CDL-A,MI,2017-04-03,On Leave,2,96.7,TX
+DRV-0050,Patricia,Jackson,CDL-C,NC,2017-08-19,Active,21,70.6,FL
+DRV-0051,Karen,White,CDL-A,CA,2017-12-19,On Leave,14,88.0,NC
+DRV-0052,David,Garcia,CDL-C,IL,2019-01-16,Active,15,87.9,OH
+DRV-0053,Michael,Brown,CDL-A,CA,2019-08-01,Terminated,17,95.8,MI
+DRV-0054,Michael,Brown,CDL-A,GA,2024-09-05,Active,20,88.0,MI
+DRV-0055,Karen,Jones,CDL-C,MI,2022-08-25,Terminated,1,96.9,NY
+DRV-0056,Maria,Martin,CDL-A,GA,2022-11-10,Active,25,81.4,NC
+DRV-0057,Michael,Wilson,CDL-B,CA,2023-06-19,Active,3,78.5,MI
+DRV-0058,James,Smith,CDL-C,MI,2021-08-02,Active,4,85.6,NY
+DRV-0059,Richard,Martin,CDL-B,OH,2024-05-06,Active,5,82.8,NC
+DRV-0060,Sarah,Moore,CDL-C,FL,2019-11-06,Active,22,81.9,CA
+DRV-0061,Karen,Garcia,CDL-B,MI,2021-08-21,On Leave,18,84.5,FL
+DRV-0062,Joseph,Jones,CDL-C,OH,2023-06-26,Terminated,24,76.9,TX
+DRV-0063,Joseph,Taylor,CDL-C,NC,2018-02-16,Active,23,90.5,PA
+DRV-0064,James,Williams,CDL-A,GA,2018-10-22,Active,20,83.1,OH
+DRV-0065,Robert,Johnson,CDL-C,NY,2019-12-15,Active,13,88.4,MI
+DRV-0066,Maria,Garcia,CDL-C,GA,2020-03-20,Active,15,70.3,MI
+DRV-0067,Barbara,Garcia,CDL-C,PA,2020-03-18,Active,12,77.2,PA
+DRV-0068,Joseph,Moore,CDL-C,NY,2018-10-08,Active,13,87.6,MI
+DRV-0069,Robert,Williams,CDL-C,FL,2017-03-05,Active,24,94.9,NC
+DRV-0070,David,Davis,CDL-C,CA,2020-11-27,Active,15,97.9,NC
+DRV-0071,Sarah,Brown,CDL-C,OH,2017-01-21,Active,17,78.8,OH
+DRV-0072,David,Lee,CDL-B,NC,2022-10-05,Active,16,93.1,IL
+DRV-0073,James,White,CDL-A,FL,2022-02-24,Active,3,81.5,CA
+DRV-0074,Richard,Martin,CDL-B,MI,2024-08-05,Active,18,70.3,FL
+DRV-0075,Joseph,Taylor,CDL-A,MI,2019-10-15,Terminated,6,84.3,IL
+DRV-0076,Patricia,Miller,CDL-B,CA,2019-06-16,Active,8,92.1,FL
+DRV-0077,Barbara,Moore,CDL-A,OH,2019-04-28,Active,4,97.6,GA
+DRV-0078,Maria,White,CDL-B,NC,2023-11-21,Active,11,84.8,NC
+DRV-0079,David,Jackson,CDL-A,NC,2020-02-01,Active,5,71.6,NY
+DRV-0080,Jessica,Jackson,CDL-C,TX,2022-05-15,Terminated,15,99.3,MI
+DRV-0081,James,Smith,CDL-C,CA,2022-03-01,Active,13,87.4,IL
+DRV-0082,David,Garcia,CDL-C,FL,2021-01-22,Active,8,78.1,NC
+DRV-0083,Karen,Martin,CDL-A,NY,2020-11-07,Active,23,92.6,IL
+DRV-0084,Patricia,Jones,CDL-C,CA,2021-06-30,On Leave,4,91.6,CA
+DRV-0085,Joseph,Miller,CDL-A,TX,2023-03-26,Terminated,16,94.2,TX
+DRV-0086,Richard,White,CDL-B,FL,2021-09-24,Active,18,95.8,PA
+DRV-0087,Patricia,Johnson,CDL-A,FL,2021-06-21,Active,16,95.2,OH
+DRV-0088,David,Moore,CDL-B,MI,2022-01-18,Active,18,98.0,FL
+DRV-0089,Linda,Moore,CDL-C,NC,2020-11-11,Terminated,7,87.3,MI
+DRV-0090,Richard,White,CDL-C,GA,2018-12-17,Active,3,81.4,FL
+DRV-0091,Patricia,Taylor,CDL-B,NC,2022-03-16,Terminated,19,82.1,OH
+DRV-0092,Barbara,Taylor,CDL-B,FL,2017-11-22,Active,23,78.0,NY
+DRV-0093,Jessica,Lee,CDL-B,TX,2020-01-18,Active,6,95.6,TX
+DRV-0094,Robert,Miller,CDL-A,NY,2019-08-21,Active,4,72.9,GA
+DRV-0095,Joseph,Williams,CDL-A,FL,2023-02-26,Active,20,74.7,NY
+DRV-0096,Susan,Lee,CDL-C,TX,2020-06-22,Active,5,85.8,TX
+DRV-0097,Jessica,Taylor,CDL-B,GA,2017-04-29,Active,18,98.0,MI
+DRV-0098,Patricia,Lee,CDL-C,NC,2021-12-29,Active,14,85.7,MI
+DRV-0099,Barbara,Williams,CDL-B,FL,2020-06-23,Active,12,82.4,TX
+DRV-0100,Michael,Moore,CDL-B,GA,2020-05-29,Active,18,70.2,GA
+DRV-0101,Sarah,Anderson,CDL-C,CA,2022-05-10,Active,1,86.4,CA
+DRV-0102,Joseph,Davis,CDL-A,NY,2021-08-15,Terminated,13,76.6,OH
+DRV-0103,David,Anderson,CDL-C,MI,2021-09-27,On Leave,9,82.4,OH
+DRV-0104,Linda,Lee,CDL-C,GA,2019-01-19,Terminated,9,91.0,GA
+DRV-0105,Michael,Johnson,CDL-C,PA,2019-02-10,Terminated,6,99.2,FL
+DRV-0106,Thomas,Smith,CDL-A,OH,2020-01-09,Active,5,70.4,CA
+DRV-0107,Karen,Moore,CDL-B,PA,2020-11-02,Active,11,72.4,TX
+DRV-0108,Joseph,Williams,CDL-C,GA,2017-08-19,Active,6,75.8,FL
+DRV-0109,Barbara,Jackson,CDL-B,CA,2021-04-13,Active,24,99.8,CA
+DRV-0110,Linda,Miller,CDL-B,NY,2022-03-04,Active,22,98.8,IL
+DRV-0111,Maria,Brown,CDL-B,GA,2018-10-13,Active,21,79.0,IL
+DRV-0112,Linda,Davis,CDL-C,NY,2017-08-03,Active,11,70.5,FL
+DRV-0113,Barbara,Smith,CDL-A,NC,2023-07-24,Active,23,84.3,NC
+DRV-0114,Robert,Davis,CDL-A,GA,2018-09-28,Active,3,90.6,IL
+DRV-0115,Jessica,Jones,CDL-C,MI,2024-01-06,Active,4,73.8,CA
+DRV-0116,Jessica,Lee,CDL-C,CA,2020-07-22,Active,1,90.7,IL
+DRV-0117,Maria,White,CDL-C,GA,2018-07-07,Active,18,78.8,GA
+DRV-0118,Jessica,Taylor,CDL-C,GA,2019-02-18,On Leave,9,96.0,NC
+DRV-0119,Michael,Lee,CDL-B,FL,2023-03-23,Active,18,81.0,PA
+DRV-0120,Patricia,Smith,CDL-C,IL,2024-02-28,Active,25,88.6,IL
+DRV-0121,Joseph,Miller,CDL-C,GA,2017-09-18,On Leave,25,86.5,NC
+DRV-0122,Richard,Brown,CDL-A,MI,2020-03-06,Terminated,22,72.0,TX
+DRV-0123,Linda,White,CDL-A,OH,2019-01-03,On Leave,2,87.1,NY
+DRV-0124,David,Johnson,CDL-B,CA,2024-05-19,Active,20,91.5,PA
+DRV-0125,Robert,Lee,CDL-C,PA,2019-05-06,Active,12,86.7,NY
+DRV-0126,David,Johnson,CDL-C,OH,2021-02-21,Active,10,72.3,CA
+DRV-0127,Barbara,Jackson,CDL-A,CA,2022-10-30,Active,17,89.7,NC
+DRV-0128,Sarah,Brown,CDL-C,NC,2024-01-07,Active,12,90.2,NY
+DRV-0129,Patricia,Jackson,CDL-C,IL,2018-03-04,Active,22,74.7,NC
+DRV-0130,Richard,Taylor,CDL-B,NY,2021-12-21,Active,25,89.0,IL
+DRV-0131,William,Jackson,CDL-C,FL,2023-10-30,Active,12,98.8,GA
+DRV-0132,Maria,Anderson,CDL-C,PA,2021-06-16,Active,17,74.1,FL
+DRV-0133,William,Taylor,CDL-A,FL,2017-01-28,Active,18,85.3,NC
+DRV-0134,Maria,Lee,CDL-B,TX,2023-06-01,Active,5,77.9,NC
+DRV-0135,Susan,Williams,CDL-C,NY,2019-10-22,Active,19,97.5,OH
+DRV-0136,Karen,Brown,CDL-C,FL,2020-08-23,Active,2,91.9,NC
+DRV-0137,Maria,Taylor,CDL-B,NY,2021-04-13,On Leave,14,97.9,OH
+DRV-0138,James,Jackson,CDL-A,FL,2019-07-19,Active,17,71.2,MI
+DRV-0139,Barbara,Jones,CDL-A,NY,2023-05-04,Active,15,92.6,NC
+DRV-0140,Sarah,Anderson,CDL-B,TX,2022-08-31,Active,5,80.1,GA
+DRV-0141,Joseph,Wilson,CDL-A,NY,2023-05-31,On Leave,17,83.0,TX
+DRV-0142,William,White,CDL-B,NC,2018-07-08,Active,7,86.8,MI
+DRV-0143,David,Martin,CDL-B,NC,2019-10-07,Active,3,73.4,NY
+DRV-0144,William,Taylor,CDL-B,NC,2021-10-02,Active,21,70.7,FL
+DRV-0145,Thomas,Jones,CDL-B,PA,2018-11-26,Active,8,76.0,IL
+DRV-0146,Robert,Brown,CDL-C,PA,2018-10-02,On Leave,8,98.5,TX
+DRV-0147,Linda,Anderson,CDL-B,GA,2020-03-25,Active,1,80.0,MI
+DRV-0148,David,White,CDL-C,TX,2019-05-19,Active,23,91.0,PA
+DRV-0149,Maria,Wilson,CDL-A,PA,2021-03-24,On Leave,10,76.0,NC
+DRV-0150,James,Williams,CDL-B,FL,2020-01-18,On Leave,22,95.6,IL
+DRV-0151,Joseph,Davis,CDL-B,MI,2018-03-19,Active,23,73.0,IL
+DRV-0152,Robert,Garcia,CDL-A,MI,2022-06-10,On Leave,15,86.8,PA
+DRV-0153,Susan,Taylor,CDL-B,NY,2017-06-13,Active,24,74.7,IL
+DRV-0154,Susan,Davis,CDL-C,FL,2024-09-04,Active,2,88.8,NY
+DRV-0155,Barbara,Jones,CDL-B,NY,2017-05-02,Active,22,74.1,NY
+DRV-0156,Barbara,Martin,CDL-A,NC,2022-11-04,Active,5,82.8,FL
+DRV-0157,Michael,Miller,CDL-C,TX,2023-10-17,Active,19,86.2,CA
+DRV-0158,Michael,Martin,CDL-A,NC,2018-07-21,On Leave,6,79.5,MI
+DRV-0159,Patricia,Taylor,CDL-A,PA,2022-12-25,On Leave,25,79.6,NY
+DRV-0160,David,Jones,CDL-A,OH,2021-08-13,Active,5,75.5,NC
+DRV-0161,Barbara,Davis,CDL-A,PA,2023-12-04,On Leave,12,72.4,GA
+DRV-0162,Karen,Moore,CDL-A,NY,2018-07-05,Active,16,84.2,TX
+DRV-0163,Sarah,Smith,CDL-B,NY,2019-03-04,Active,8,92.3,CA
+DRV-0164,Thomas,White,CDL-C,IL,2019-04-19,Active,15,96.6,NY
+DRV-0165,Joseph,Taylor,CDL-B,NC,2021-07-18,Active,24,87.2,MI
+DRV-0166,Maria,Brown,CDL-B,GA,2022-11-23,Active,2,96.3,CA
+DRV-0167,Maria,Jackson,CDL-C,PA,2022-10-27,On Leave,7,78.7,NY
+DRV-0168,Patricia,Martin,CDL-B,NC,2020-06-02,Active,2,90.7,TX
+DRV-0169,Robert,Brown,CDL-A,NC,2022-03-15,Active,23,86.4,NY
+DRV-0170,James,Garcia,CDL-B,NC,2021-08-22,Active,23,96.9,GA
+DRV-0171,Patricia,Brown,CDL-A,OH,2018-01-06,Active,23,83.5,IL
+DRV-0172,Joseph,Garcia,CDL-B,MI,2017-12-17,Terminated,13,71.3,TX
+DRV-0173,Michael,Garcia,CDL-A,TX,2020-10-05,Active,25,91.4,NY
+DRV-0174,Thomas,Anderson,CDL-C,TX,2020-06-16,Active,4,97.0,CA
+DRV-0175,David,Smith,CDL-B,GA,2017-01-16,Active,16,86.3,PA
+DRV-0176,William,White,CDL-B,NY,2023-10-28,Active,15,72.4,NC
+DRV-0177,David,Miller,CDL-A,TX,2017-01-28,Active,5,71.7,IL
+DRV-0178,Maria,Anderson,CDL-B,OH,2017-06-01,Active,2,73.3,TX
+DRV-0179,Patricia,Lee,CDL-C,NC,2018-10-24,Active,12,97.9,OH
+DRV-0180,Joseph,Williams,CDL-B,MI,2020-05-11,Active,3,78.8,TX
+DRV-0181,David,Taylor,CDL-C,NY,2018-05-16,Terminated,17,76.3,CA
+DRV-0182,Robert,White,CDL-C,NC,2023-11-13,Active,23,78.6,NC
+DRV-0183,Jessica,Jones,CDL-C,NC,2020-07-21,Active,16,85.6,GA
+DRV-0184,Barbara,Anderson,CDL-A,PA,2022-07-12,Terminated,4,70.7,OH
+DRV-0185,Sarah,Johnson,CDL-B,IL,2019-05-01,Active,18,94.2,CA
+DRV-0186,Susan,Wilson,CDL-A,FL,2017-02-17,Terminated,10,85.2,IL
+DRV-0187,Richard,Taylor,CDL-B,NC,2017-01-27,Active,20,98.8,TX
+DRV-0188,Richard,White,CDL-B,PA,2019-03-07,Active,21,74.1,TX
+DRV-0189,Richard,Lee,CDL-B,PA,2024-01-15,Active,17,79.0,IL
+DRV-0190,William,Taylor,CDL-B,OH,2023-03-26,Active,5,78.4,PA
+DRV-0191,Patricia,Jackson,CDL-A,NC,2020-10-22,Active,4,95.9,FL
+DRV-0192,David,Martin,CDL-A,GA,2020-07-13,Active,8,81.1,FL
+DRV-0193,Patricia,Brown,CDL-B,PA,2019-06-06,Active,25,76.1,OH
+DRV-0194,Karen,Jones,CDL-A,IL,2021-12-24,Active,16,92.0,MI
+DRV-0195,Linda,Jones,CDL-A,PA,2020-06-26,Active,15,81.6,MI
+DRV-0196,Maria,Williams,CDL-B,GA,2018-04-21,On Leave,2,73.1,FL
+DRV-0197,Susan,Miller,CDL-B,CA,2017-04-04,Terminated,7,78.6,MI
+DRV-0198,Linda,Wilson,CDL-A,TX,2020-08-01,Terminated,9,73.4,NC
+DRV-0199,William,Moore,CDL-C,IL,2023-04-13,Active,9,74.2,FL
+DRV-0200,Robert,Anderson,CDL-C,IL,2023-06-11,Active,18,83.3,TX
+DRV-0201,Maria,Brown,CDL-B,PA,2017-04-30,Active,3,82.8,TX
+DRV-0202,Thomas,Moore,CDL-B,IL,2023-09-09,Active,7,91.4,MI
+DRV-0203,Michael,Williams,CDL-C,GA,2017-11-19,Active,4,83.7,GA
+DRV-0204,Michael,Wilson,CDL-B,NY,2022-04-13,Active,6,91.0,IL
+DRV-0205,James,Williams,CDL-B,OH,2020-08-24,Active,12,84.4,TX
+DRV-0206,Michael,Brown,CDL-B,OH,2020-03-03,Active,11,86.7,OH
+DRV-0207,Joseph,Martin,CDL-A,NC,2020-05-23,Active,8,86.4,GA
+DRV-0208,William,Martin,CDL-B,NC,2021-04-23,Active,11,86.3,CA
+DRV-0209,Robert,White,CDL-A,NC,2018-12-11,Active,20,83.9,MI
+DRV-0210,Susan,Jackson,CDL-A,NC,2018-02-05,Terminated,4,90.6,NC
+DRV-0211,Maria,Williams,CDL-A,TX,2021-04-03,Active,19,97.1,PA
+DRV-0212,Thomas,Anderson,CDL-B,NC,2018-08-25,Active,19,83.4,CA
+DRV-0213,Susan,Martin,CDL-C,IL,2024-08-24,Active,3,87.5,NC
+DRV-0214,Michael,Anderson,CDL-A,IL,2022-09-23,Active,18,99.0,PA
+DRV-0215,Susan,Smith,CDL-A,NY,2023-04-14,Active,23,87.7,IL
+DRV-0216,Sarah,Miller,CDL-C,TX,2021-04-18,Active,16,74.2,MI
+DRV-0217,Sarah,Jones,CDL-B,TX,2021-04-26,Active,5,70.3,PA
+DRV-0218,Karen,Martin,CDL-A,OH,2018-08-14,Active,5,89.3,NY
+DRV-0219,Sarah,Garcia,CDL-B,MI,2022-02-12,Active,14,86.6,GA
+DRV-0220,Patricia,Martin,CDL-C,PA,2021-04-26,Active,19,84.9,CA
+DRV-0221,Jessica,Johnson,CDL-A,NC,2022-08-19,Terminated,16,91.1,OH
+DRV-0222,Robert,Jones,CDL-C,MI,2023-07-06,Active,25,93.4,GA
+DRV-0223,Robert,Davis,CDL-B,OH,2022-10-20,Active,22,89.0,NC
+DRV-0224,Richard,Smith,CDL-B,GA,2020-07-04,Terminated,17,97.2,NC
+DRV-0225,Susan,Anderson,CDL-A,PA,2020-09-20,Active,23,97.7,FL
+DRV-0226,Karen,Garcia,CDL-C,PA,2023-04-29,Active,22,99.7,NC
+DRV-0227,Robert,Jones,CDL-C,OH,2017-04-23,Active,9,77.6,NC
+DRV-0228,David,Smith,CDL-C,OH,2020-02-26,Active,20,75.2,NC
+DRV-0229,Jessica,Garcia,CDL-B,CA,2018-09-13,Terminated,16,75.4,MI
+DRV-0230,Michael,Jones,CDL-B,NY,2017-05-17,Active,25,81.5,GA
+DRV-0231,Jessica,Johnson,CDL-C,FL,2024-02-26,On Leave,25,94.6,PA
+DRV-0232,Karen,Anderson,CDL-B,MI,2018-11-19,Active,8,81.4,NY
+DRV-0233,Sarah,Smith,CDL-B,GA,2022-04-29,Active,13,90.4,MI
+DRV-0234,Jessica,Martin,CDL-C,FL,2024-08-30,Active,11,78.1,OH
+DRV-0235,Joseph,Lee,CDL-C,CA,2019-11-13,Active,24,90.2,CA
+DRV-0236,Patricia,Taylor,CDL-C,PA,2022-11-01,Active,22,70.3,OH
+DRV-0237,Linda,Lee,CDL-B,CA,2017-02-19,On Leave,24,78.5,CA
+DRV-0238,Robert,Johnson,CDL-C,CA,2017-05-21,Active,20,89.1,OH
+DRV-0239,Joseph,Garcia,CDL-A,TX,2017-12-21,Terminated,9,78.8,OH
+DRV-0240,David,Martin,CDL-C,IL,2024-03-02,Active,9,74.9,OH
+DRV-0241,Joseph,Taylor,CDL-A,FL,2020-02-11,On Leave,9,75.3,OH
+DRV-0242,Joseph,Garcia,CDL-C,GA,2022-07-09,Active,4,74.3,NY
+DRV-0243,Linda,Lee,CDL-C,FL,2019-06-15,Active,4,71.0,OH
+DRV-0244,Thomas,Smith,CDL-B,TX,2023-05-31,On Leave,21,89.2,PA
+DRV-0245,Michael,Taylor,CDL-B,NC,2024-06-16,Active,1,85.5,GA
+DRV-0246,Robert,Davis,CDL-A,NY,2022-05-14,Active,23,94.5,GA
+DRV-0247,Jessica,Taylor,CDL-C,FL,2018-05-13,Active,13,71.7,OH
+DRV-0248,Richard,Williams,CDL-B,FL,2021-02-06,Active,21,76.1,MI
+DRV-0249,William,Anderson,CDL-C,NY,2017-06-12,Terminated,4,88.9,IL
+DRV-0250,Thomas,Miller,CDL-A,PA,2022-06-17,Active,7,70.8,NC
+DRV-0251,Robert,Anderson,CDL-B,MI,2019-09-05,Active,15,99.0,PA
+DRV-0252,Richard,Johnson,CDL-B,OH,2017-06-02,Active,7,94.2,MI
+DRV-0253,Michael,Davis,CDL-A,PA,2022-02-22,Active,24,74.2,PA
+DRV-0254,Barbara,Jones,CDL-A,TX,2022-04-16,Active,21,71.5,FL
+DRV-0255,Patricia,Williams,CDL-A,OH,2018-02-04,Active,16,87.8,NC
+DRV-0256,William,Martin,CDL-B,NY,2019-06-24,Active,11,73.6,NC
+DRV-0257,William,Johnson,CDL-C,TX,2023-02-15,Active,11,71.9,FL
+DRV-0258,Jessica,Garcia,CDL-B,CA,2018-08-03,Active,19,71.2,OH
+DRV-0259,Patricia,Smith,CDL-B,OH,2024-02-04,Active,1,70.2,OH
+DRV-0260,Susan,Martin,CDL-C,GA,2024-04-24,Active,23,73.8,TX
+DRV-0261,Thomas,Martin,CDL-A,TX,2024-03-06,Active,20,90.8,NC
+DRV-0262,Robert,Anderson,CDL-B,NY,2019-01-09,Active,1,86.7,CA
+DRV-0263,Jessica,Davis,CDL-B,CA,2018-04-28,Active,9,71.6,OH
+DRV-0264,Karen,White,CDL-A,TX,2018-09-05,Active,22,97.7,PA
+DRV-0265,William,Martin,CDL-B,IL,2024-03-27,Active,20,94.2,GA
+DRV-0266,Maria,Garcia,CDL-A,PA,2017-06-28,Active,16,85.4,OH
+DRV-0267,Richard,Martin,CDL-A,IL,2019-08-23,Active,8,93.4,IL
+DRV-0268,Sarah,Miller,CDL-B,CA,2019-07-23,Active,3,84.1,GA
+DRV-0269,William,Lee,CDL-A,NY,2017-08-12,Active,12,74.1,CA
+DRV-0270,William,Taylor,CDL-A,PA,2024-02-03,Active,23,87.1,FL
+DRV-0271,Thomas,Lee,CDL-B,TX,2018-07-15,Active,25,80.3,FL
+DRV-0272,Patricia,Davis,CDL-A,NY,2023-10-10,On Leave,17,84.7,CA
+DRV-0273,Thomas,Wilson,CDL-A,NY,2023-08-22,Active,24,96.2,CA
+DRV-0274,Barbara,Jones,CDL-C,PA,2020-09-03,Active,14,99.4,PA
+DRV-0275,Maria,Martin,CDL-C,NY,2022-04-13,Active,16,94.3,OH
+DRV-0276,Robert,Smith,CDL-C,NY,2022-01-29,Active,7,74.0,FL
+DRV-0277,James,White,CDL-C,FL,2019-09-08,Active,6,91.1,NC
+DRV-0278,Thomas,Jones,CDL-C,NY,2023-07-20,Terminated,6,93.7,IL
+DRV-0279,James,Williams,CDL-B,IL,2024-01-13,Active,17,71.0,NY
+DRV-0280,William,Williams,CDL-C,IL,2020-01-12,Active,24,98.0,MI
+DRV-0281,Maria,Brown,CDL-B,IL,2024-07-27,Active,15,88.6,IL
+DRV-0282,Robert,Miller,CDL-A,IL,2021-02-10,Active,8,86.2,GA
+DRV-0283,Barbara,Taylor,CDL-B,FL,2023-07-06,Active,17,90.4,FL
+DRV-0284,Jessica,Lee,CDL-B,MI,2017-08-13,Active,17,94.9,GA
+DRV-0285,Susan,Lee,CDL-C,IL,2022-12-20,Active,22,98.4,OH
+DRV-0286,Robert,Jackson,CDL-A,FL,2019-02-12,Active,3,73.3,FL
+DRV-0287,Karen,Jones,CDL-A,MI,2018-04-05,Active,21,70.7,NY
+DRV-0288,Michael,White,CDL-B,NY,2024-08-28,Active,15,92.1,PA
+DRV-0289,James,Davis,CDL-C,IL,2020-04-10,Active,14,87.4,IL
+DRV-0290,Thomas,Lee,CDL-B,NC,2022-06-16,Active,5,96.9,FL
+DRV-0291,Karen,Moore,CDL-B,PA,2018-12-06,Active,5,80.6,GA
+DRV-0292,Patricia,Anderson,CDL-A,TX,2018-11-14,Active,23,90.8,TX
+DRV-0293,Maria,Taylor,CDL-C,TX,2018-10-24,Active,15,77.8,TX
+DRV-0294,Maria,Taylor,CDL-B,TX,2019-04-22,Active,12,83.5,TX
+DRV-0295,James,Jackson,CDL-B,TX,2022-12-27,Active,15,97.8,TX
+DRV-0296,Richard,Anderson,CDL-B,FL,2017-01-19,Active,25,99.4,NC
+DRV-0297,Thomas,Taylor,CDL-C,OH,2024-06-25,Active,24,84.4,PA
+DRV-0298,Linda,Anderson,CDL-A,NY,2018-07-27,Active,20,95.2,GA
+DRV-0299,Maria,Miller,CDL-C,MI,2021-01-04,Active,8,93.4,FL
+DRV-0300,Thomas,Williams,CDL-C,NY,2019-03-14,Active,7,84.7,NC
